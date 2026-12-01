@@ -1,0 +1,8 @@
+{
+  "name": "Remix BrewManage",
+  "description": "A premium, responsive management system for coffee shops, featuring intelligent inventory tracking, POS billing, and real-time sales analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

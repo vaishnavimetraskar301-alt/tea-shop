@@ -1,0 +1,884 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "productId": "AR-101",
+      "name": "Signature Velvet Flat White",
+      "category": "Hot Coffee",
+      "purchasePrice": 75,
+      "sellingPrice": 240,
+      "availableQuantity": 47,
+      "minStockLevel": 15,
+      "supplierName": "Chikmagalur Estate Roasters",
+      "expiryDate": "2027-05-20",
+      "image": "/src/assets/images/product_hot_coffee_latte_1796134404853.jpg"
+    },
+    {
+      "id": "prod-2",
+      "productId": "AR-102",
+      "name": "Roasted Hazelnut Cappuccino",
+      "category": "Hot Coffee",
+      "purchasePrice": 80,
+      "sellingPrice": 260,
+      "availableQuantity": 42,
+      "minStockLevel": 15,
+      "supplierName": "Chikmagalur Estate Roasters",
+      "expiryDate": "2027-05-15",
+      "image": "/src/assets/images/product_hot_coffee_latte_1796134404853.jpg"
+    },
+    {
+      "id": "prod-3",
+      "productId": "AR-103",
+      "name": "Single-Origin Malabar Cortado",
+      "category": "Hot Coffee",
+      "purchasePrice": 70,
+      "sellingPrice": 220,
+      "availableQuantity": 30,
+      "minStockLevel": 15,
+      "supplierName": "Chikmagalur Estate Roasters",
+      "expiryDate": "2027-04-30",
+      "image": "/src/assets/images/product_hot_coffee_latte_1796134404853.jpg"
+    },
+    {
+      "id": "prod-4",
+      "productId": "AR-104",
+      "name": "Salted Caramel Cold Brew Reserve",
+      "category": "Cold Coffee",
+      "purchasePrice": 85,
+      "sellingPrice": 280,
+      "availableQuantity": 36,
+      "minStockLevel": 14,
+      "supplierName": "Chikmagalur Estate Roasters",
+      "expiryDate": "2027-06-10",
+      "image": "/src/assets/images/product_iced_coffee_frappe_1796134392994.jpg"
+    },
+    {
+      "id": "prod-5",
+      "productId": "AR-105",
+      "name": "Belgian Mocha Cream Frappe",
+      "category": "Cold Coffee",
+      "purchasePrice": 95,
+      "sellingPrice": 310,
+      "availableQuantity": 30,
+      "minStockLevel": 15,
+      "supplierName": "Artisan Dairy & Cocoa Co.",
+      "expiryDate": "2027-03-25",
+      "image": "/src/assets/images/product_iced_coffee_frappe_1796134392994.jpg"
+    },
+    {
+      "id": "prod-6",
+      "productId": "AR-106",
+      "name": "Royal Darjeeling Masala Chai Pot",
+      "category": "Tea",
+      "purchasePrice": 55,
+      "sellingPrice": 190,
+      "availableQuantity": 64,
+      "minStockLevel": 20,
+      "supplierName": "Darjeeling Imperial Leaf",
+      "expiryDate": "2027-08-15",
+      "image": "/src/assets/images/product_artisan_tea_infusion_1796134406408.jpg"
+    },
+    {
+      "id": "prod-7",
+      "productId": "AR-107",
+      "name": "Assam Golden Tip Cardamom Tea",
+      "category": "Tea",
+      "purchasePrice": 50,
+      "sellingPrice": 175,
+      "availableQuantity": 11,
+      "minStockLevel": 18,
+      "supplierName": "Darjeeling Imperial Leaf",
+      "expiryDate": "2027-07-12",
+      "image": "/src/assets/images/product_artisan_tea_infusion_1796134406408.jpg"
+    },
+    {
+      "id": "prod-8",
+      "productId": "AR-108",
+      "name": "Uji Ceremonial Matcha Infusion",
+      "category": "Green Tea",
+      "purchasePrice": 110,
+      "sellingPrice": 295,
+      "availableQuantity": 28,
+      "minStockLevel": 12,
+      "supplierName": "Kyoto Botanicals India",
+      "expiryDate": "2027-05-01",
+      "image": "/src/assets/images/product_artisan_tea_infusion_1796134406408.jpg"
+    },
+    {
+      "id": "prod-9",
+      "productId": "AR-109",
+      "name": "Himalayan Jasmine Pearl Green Tea",
+      "category": "Green Tea",
+      "purchasePrice": 65,
+      "sellingPrice": 210,
+      "availableQuantity": 27,
+      "minStockLevel": 12,
+      "supplierName": "Kyoto Botanicals India",
+      "expiryDate": "2027-06-18",
+      "image": "/src/assets/images/product_artisan_tea_infusion_1796134406408.jpg"
+    },
+    {
+      "id": "prod-10",
+      "productId": "AR-110",
+      "name": "Madagascar Vanilla Bean Milkshake",
+      "category": "Milkshakes",
+      "purchasePrice": 90,
+      "sellingPrice": 275,
+      "availableQuantity": 24,
+      "minStockLevel": 10,
+      "supplierName": "Artisan Dairy & Cocoa Co.",
+      "expiryDate": "2027-02-28",
+      "image": "/src/assets/images/product_iced_coffee_frappe_1796134392994.jpg"
+    },
+    {
+      "id": "prod-11",
+      "productId": "AR-111",
+      "name": "Almond Butter Flaky Croissant",
+      "category": "Bakery Items",
+      "purchasePrice": 65,
+      "sellingPrice": 195,
+      "availableQuantity": 32,
+      "minStockLevel": 12,
+      "supplierName": "Le Fourneau Boulangerie",
+      "expiryDate": "2026-12-10",
+      "image": "/src/assets/images/product_bakery_croissant_1796134405356.jpg"
+    },
+    {
+      "id": "prod-12",
+      "productId": "AR-112",
+      "name": "Belgian 70% Dark Ganache Tart",
+      "category": "Bakery Items",
+      "purchasePrice": 85,
+      "sellingPrice": 245,
+      "availableQuantity": 5,
+      "minStockLevel": 12,
+      "supplierName": "Le Fourneau Boulangerie",
+      "expiryDate": "2026-12-12",
+      "image": "/src/assets/images/product_bakery_croissant_1796134405356.jpg"
+    },
+    {
+      "id": "prod-13",
+      "productId": "AR-113",
+      "name": "Smoked Paneer & Herb Focaccia Panini",
+      "category": "Snacks",
+      "purchasePrice": 95,
+      "sellingPrice": 265,
+      "availableQuantity": 22,
+      "minStockLevel": 10,
+      "supplierName": "Le Fourneau Boulangerie",
+      "expiryDate": "2026-12-09",
+      "image": "/src/assets/images/product_bakery_croissant_1796134405356.jpg"
+    },
+    {
+      "id": "prod-14",
+      "productId": "AR-114",
+      "name": "Spiced Hibiscus & Blood Orange Cooler",
+      "category": "Other Beverages",
+      "purchasePrice": 60,
+      "sellingPrice": 215,
+      "availableQuantity": 19,
+      "minStockLevel": 10,
+      "supplierName": "Kyoto Botanicals India",
+      "expiryDate": "2027-04-14",
+      "image": "/src/assets/images/product_artisan_tea_infusion_1796134406408.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1796140750297",
+      "invoiceNumber": "INV-2026-8421",
+      "date": "2026-12-01T15:59:10.297Z",
+      "customerName": "Priya Nair",
+      "customerPhone": "9876501234",
+      "items": [
+        {
+          "productId": "AR-101",
+          "productName": "Signature Velvet Flat White",
+          "category": "Hot Coffee",
+          "quantity": 1,
+          "unitPrice": 240,
+          "purchasePrice": 75,
+          "amount": 240
+        }
+      ],
+      "subtotal": 240,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 12,
+      "grandTotal": 252,
+      "paymentMethod": "UPI",
+      "status": "Completed",
+      "cashierName": "Vikramaditya Rao"
+    },
+    {
+      "id": "ord-101",
+      "invoiceNumber": "INV-2026-8410",
+      "date": "2026-12-01T11:15:00.000Z",
+      "customerName": "Siddharth Malhotra",
+      "customerPhone": "9845011223",
+      "items": [
+        {
+          "productId": "AR-101",
+          "productName": "Signature Velvet Flat White",
+          "category": "Hot Coffee",
+          "quantity": 2,
+          "unitPrice": 240,
+          "purchasePrice": 75,
+          "amount": 480
+        },
+        {
+          "productId": "AR-111",
+          "productName": "Almond Butter Flaky Croissant",
+          "category": "Bakery Items",
+          "quantity": 2,
+          "unitPrice": 195,
+          "purchasePrice": 65,
+          "amount": 390
+        }
+      ],
+      "subtotal": 870,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 43.5,
+      "grandTotal": 914,
+      "paymentMethod": "UPI",
+      "status": "Completed",
+      "cashierName": "Ananya Sharma"
+    },
+    {
+      "id": "ord-102",
+      "invoiceNumber": "INV-2026-8409",
+      "date": "2026-12-01T12:15:00.000Z",
+      "customerName": "Meera Krishnan",
+      "customerPhone": "9900145821",
+      "items": [
+        {
+          "productId": "AR-106",
+          "productName": "Royal Darjeeling Masala Chai Pot",
+          "category": "Tea",
+          "quantity": 3,
+          "unitPrice": 190,
+          "purchasePrice": 55,
+          "amount": 570
+        },
+        {
+          "productId": "AR-113",
+          "productName": "Smoked Paneer & Herb Focaccia Panini",
+          "category": "Snacks",
+          "quantity": 2,
+          "unitPrice": 265,
+          "purchasePrice": 95,
+          "amount": 530
+        }
+      ],
+      "subtotal": 1100,
+      "discountPercent": 5,
+      "discountAmount": 55,
+      "gstPercent": 5,
+      "gstAmount": 52.25,
+      "grandTotal": 1097,
+      "paymentMethod": "Card",
+      "status": "Completed",
+      "cashierName": "Ananya Sharma"
+    },
+    {
+      "id": "ord-103",
+      "invoiceNumber": "INV-2026-8408",
+      "date": "2026-12-01T13:15:00.000Z",
+      "customerName": "Kabir Singhania",
+      "customerPhone": "9886734190",
+      "items": [
+        {
+          "productId": "AR-104",
+          "productName": "Salted Caramel Cold Brew Reserve",
+          "category": "Cold Coffee",
+          "quantity": 2,
+          "unitPrice": 280,
+          "purchasePrice": 85,
+          "amount": 560
+        },
+        {
+          "productId": "AR-108",
+          "productName": "Uji Ceremonial Matcha Infusion",
+          "category": "Green Tea",
+          "quantity": 1,
+          "unitPrice": 295,
+          "purchasePrice": 110,
+          "amount": 295
+        }
+      ],
+      "subtotal": 855,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 42.75,
+      "grandTotal": 898,
+      "paymentMethod": "UPI",
+      "status": "Completed",
+      "cashierName": "Vikramaditya Rao"
+    },
+    {
+      "id": "ord-104",
+      "invoiceNumber": "INV-2026-8407",
+      "date": "2026-11-30T14:15:00.000Z",
+      "customerName": "Divya Nair",
+      "customerPhone": "9741288904",
+      "items": [
+        {
+          "productId": "AR-102",
+          "productName": "Roasted Hazelnut Cappuccino",
+          "category": "Hot Coffee",
+          "quantity": 3,
+          "unitPrice": 260,
+          "purchasePrice": 80,
+          "amount": 780
+        },
+        {
+          "productId": "AR-112",
+          "productName": "Belgian 70% Dark Ganache Tart",
+          "category": "Bakery Items",
+          "quantity": 2,
+          "unitPrice": 245,
+          "purchasePrice": 85,
+          "amount": 490
+        }
+      ],
+      "subtotal": 1270,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 63.5,
+      "grandTotal": 1334,
+      "paymentMethod": "Card",
+      "status": "Completed",
+      "cashierName": "Rohan Deshmukh"
+    },
+    {
+      "id": "ord-105",
+      "invoiceNumber": "INV-2026-8406",
+      "date": "2026-11-29T12:15:00.000Z",
+      "customerName": "Arjun Rajagopal",
+      "customerPhone": "9845920311",
+      "items": [
+        {
+          "productId": "AR-105",
+          "productName": "Belgian Mocha Cream Frappe",
+          "category": "Cold Coffee",
+          "quantity": 2,
+          "unitPrice": 310,
+          "purchasePrice": 95,
+          "amount": 620
+        },
+        {
+          "productId": "AR-106",
+          "productName": "Royal Darjeeling Masala Chai Pot",
+          "category": "Tea",
+          "quantity": 2,
+          "unitPrice": 190,
+          "purchasePrice": 55,
+          "amount": 380
+        }
+      ],
+      "subtotal": 1000,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 50,
+      "grandTotal": 1050,
+      "paymentMethod": "Cash",
+      "status": "Completed",
+      "cashierName": "Ananya Sharma"
+    },
+    {
+      "id": "ord-106",
+      "invoiceNumber": "INV-2026-8405",
+      "date": "2026-11-28T15:15:00.000Z",
+      "customerName": "Nandini Kulkarni",
+      "customerPhone": "9611478320",
+      "items": [
+        {
+          "productId": "AR-108",
+          "productName": "Uji Ceremonial Matcha Infusion",
+          "category": "Green Tea",
+          "quantity": 3,
+          "unitPrice": 295,
+          "purchasePrice": 110,
+          "amount": 885
+        },
+        {
+          "productId": "AR-111",
+          "productName": "Almond Butter Flaky Croissant",
+          "category": "Bakery Items",
+          "quantity": 3,
+          "unitPrice": 195,
+          "purchasePrice": 65,
+          "amount": 585
+        }
+      ],
+      "subtotal": 1470,
+      "discountPercent": 10,
+      "discountAmount": 147,
+      "gstPercent": 5,
+      "gstAmount": 66.15,
+      "grandTotal": 1389,
+      "paymentMethod": "UPI",
+      "status": "Completed",
+      "cashierName": "Vikramaditya Rao"
+    },
+    {
+      "id": "ord-107",
+      "invoiceNumber": "INV-2026-8404",
+      "date": "2026-11-27T11:15:00.000Z",
+      "customerName": "Rishi Kapoor",
+      "customerPhone": "9820155432",
+      "items": [
+        {
+          "productId": "AR-101",
+          "productName": "Signature Velvet Flat White",
+          "category": "Hot Coffee",
+          "quantity": 4,
+          "unitPrice": 240,
+          "purchasePrice": 75,
+          "amount": 960
+        },
+        {
+          "productId": "AR-110",
+          "productName": "Madagascar Vanilla Bean Milkshake",
+          "category": "Milkshakes",
+          "quantity": 2,
+          "unitPrice": 275,
+          "purchasePrice": 90,
+          "amount": 550
+        }
+      ],
+      "subtotal": 1510,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 75.5,
+      "grandTotal": 1586,
+      "paymentMethod": "Card",
+      "status": "Completed",
+      "cashierName": "Ananya Sharma"
+    },
+    {
+      "id": "ord-108",
+      "invoiceNumber": "INV-2026-8403",
+      "date": "2026-11-26T13:15:00.000Z",
+      "customerName": "Tanvi Bhatia",
+      "customerPhone": "9980112345",
+      "items": [
+        {
+          "productId": "AR-107",
+          "productName": "Assam Golden Tip Cardamom Tea",
+          "category": "Tea",
+          "quantity": 2,
+          "unitPrice": 175,
+          "purchasePrice": 50,
+          "amount": 350
+        }
+      ],
+      "subtotal": 350,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 17.5,
+      "grandTotal": 368,
+      "paymentMethod": "UPI",
+      "status": "Refunded",
+      "cashierName": "Rohan Deshmukh"
+    },
+    {
+      "id": "ord-109",
+      "invoiceNumber": "INV-2026-8402",
+      "date": "2026-11-19T14:15:00.000Z",
+      "customerName": "Pranav Hegde",
+      "customerPhone": "9845099881",
+      "items": [
+        {
+          "productId": "AR-101",
+          "productName": "Signature Velvet Flat White",
+          "category": "Hot Coffee",
+          "quantity": 5,
+          "unitPrice": 240,
+          "purchasePrice": 75,
+          "amount": 1200
+        },
+        {
+          "productId": "AR-106",
+          "productName": "Royal Darjeeling Masala Chai Pot",
+          "category": "Tea",
+          "quantity": 4,
+          "unitPrice": 190,
+          "purchasePrice": 55,
+          "amount": 760
+        },
+        {
+          "productId": "AR-113",
+          "productName": "Smoked Paneer & Herb Focaccia Panini",
+          "category": "Snacks",
+          "quantity": 4,
+          "unitPrice": 265,
+          "purchasePrice": 95,
+          "amount": 1060
+        }
+      ],
+      "subtotal": 3020,
+      "discountPercent": 5,
+      "discountAmount": 151,
+      "gstPercent": 5,
+      "gstAmount": 143.45,
+      "grandTotal": 3012,
+      "paymentMethod": "Card",
+      "status": "Completed",
+      "cashierName": "Vikramaditya Rao"
+    },
+    {
+      "id": "ord-110",
+      "invoiceNumber": "INV-2026-8401",
+      "date": "2026-11-12T12:15:00.000Z",
+      "customerName": "Shreya Ghoshal",
+      "customerPhone": "9830177612",
+      "items": [
+        {
+          "productId": "AR-104",
+          "productName": "Salted Caramel Cold Brew Reserve",
+          "category": "Cold Coffee",
+          "quantity": 4,
+          "unitPrice": 280,
+          "purchasePrice": 85,
+          "amount": 1120
+        },
+        {
+          "productId": "AR-112",
+          "productName": "Belgian 70% Dark Ganache Tart",
+          "category": "Bakery Items",
+          "quantity": 3,
+          "unitPrice": 245,
+          "purchasePrice": 85,
+          "amount": 735
+        }
+      ],
+      "subtotal": 1855,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "gstPercent": 5,
+      "gstAmount": 92.75,
+      "grandTotal": 1948,
+      "paymentMethod": "UPI",
+      "status": "Completed",
+      "cashierName": "Ananya Sharma"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-1",
+      "name": "Chikmagalur Estate Roasters",
+      "contactNumber": "+91 98450 67210",
+      "email": "orders@chikmagalurroasters.in",
+      "address": "Baba Budangiri Foothills, Chikmagalur, Karnataka 577101",
+      "productsSupplied": [
+        "Arabica AA Espresso Beans",
+        "Single-Origin Malabar Monsooned Coffee",
+        "Cold Brew Coarse Grind Blend"
+      ],
+      "pendingPayments": 12500,
+      "purchaseHistory": [
+        {
+          "id": "ph-1",
+          "date": "2026-11-26",
+          "itemsDescription": "45 kg Medium-Dark Arabica AA Espresso Roast",
+          "amount": 28500,
+          "status": "Paid"
+        },
+        {
+          "id": "ph-2",
+          "date": "2026-11-29",
+          "itemsDescription": "20 kg Monsooned Malabar Micro-Lot Beans",
+          "amount": 12500,
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "sup-2",
+      "name": "Darjeeling Imperial Leaf",
+      "contactNumber": "+91 98310 44920",
+      "email": "trade@darjeelingimperial.com",
+      "address": "Lebong Cart Road, Darjeeling, West Bengal 734101",
+      "productsSupplied": [
+        "First Flush Muscatel Loose Leaf Tea",
+        "Assam Orthodox Golden Tips",
+        "Whole Cardamom & Cinnamon Chai Blend"
+      ],
+      "pendingPayments": 0,
+      "purchaseHistory": [
+        {
+          "id": "ph-3",
+          "date": "2026-11-20",
+          "itemsDescription": "30 kg Darjeeling First Flush & Assam Golden Tip",
+          "amount": 19400,
+          "status": "Paid"
+        }
+      ]
+    },
+    {
+      "id": "sup-3",
+      "name": "Kyoto Botanicals India",
+      "contactNumber": "+91 99002 88319",
+      "email": "supply@kyotobotanicals.in",
+      "address": "14 Lavelle Road, Bengaluru, Karnataka 560001",
+      "productsSupplied": [
+        "Uji Ceremonial Grade Matcha Tin",
+        "Himalayan Jasmine Green Tea Pearls",
+        "Dried Hibiscus & Citrus Infusions"
+      ],
+      "pendingPayments": 8400,
+      "purchaseHistory": [
+        {
+          "id": "ph-4",
+          "date": "2026-11-27",
+          "itemsDescription": "12 Tins Ceremonial Matcha & Botanicals",
+          "amount": 8400,
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "sup-4",
+      "name": "Artisan Dairy & Cocoa Co.",
+      "contactNumber": "+91 98801 51200",
+      "email": "dispatch@artisandairy.in",
+      "address": "Plot 19, Peenya Industrial Area, Bengaluru 560058",
+      "productsSupplied": [
+        "A2 Farm Fresh Barista Whole Milk",
+        "Oat & Almond Barista Mylk",
+        "Belgian 70% Dark Couverture Chocolate"
+      ],
+      "pendingPayments": 4200,
+      "purchaseHistory": [
+        {
+          "id": "ph-5",
+          "date": "2026-11-30",
+          "itemsDescription": "180 Litres A2 Barista Milk & Oat Milk Crates",
+          "amount": 14600,
+          "status": "Paid"
+        },
+        {
+          "id": "ph-6",
+          "date": "2026-12-01",
+          "itemsDescription": "Belgian Cocoa & Madagascar Vanilla Syrup Batch",
+          "amount": 4200,
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "sup-5",
+      "name": "Le Fourneau Boulangerie",
+      "contactNumber": "+91 97405 33218",
+      "email": "wholesale@lefourneau.in",
+      "address": "8th Main, Koramangala 4th Block, Bengaluru 560034",
+      "productsSupplied": [
+        "Almond Butter Croissants",
+        "Belgian Dark Ganache Tarts",
+        "Artisanal Sourdough & Focaccia Loaves"
+      ],
+      "pendingPayments": 0,
+      "purchaseHistory": [
+        {
+          "id": "ph-7",
+          "date": "2026-11-28",
+          "itemsDescription": "Weekly Patisserie & Artisanal Bread Delivery",
+          "amount": 11200,
+          "status": "Paid"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "title": "A2 Barista Milk & Arabica Bean Restock",
+      "category": "Milk & Coffee Bean Purchases",
+      "amount": 1450,
+      "date": "2026-12-01",
+      "paymentMode": "UPI",
+      "notes": "Morning farm delivery + micro-lot espresso roast"
+    },
+    {
+      "id": "exp-2",
+      "title": "Darjeeling First Flush & Chai Spice Batch",
+      "category": "Tea Powder Purchases",
+      "amount": 780,
+      "date": "2026-11-29",
+      "paymentMode": "Bank Transfer",
+      "notes": "Monthly loose-leaf tea shipment"
+    },
+    {
+      "id": "exp-3",
+      "title": "Double-Wall Embossed Takeaway Cups & Sleeves",
+      "category": "Packaging Expenses",
+      "amount": 620,
+      "date": "2026-11-28",
+      "paymentMode": "Card",
+      "notes": "500 compostable burgundy hot cups + wooden stirrers"
+    },
+    {
+      "id": "exp-4",
+      "title": "Organic Raw Cane Sugar & Monin Hazelnut Syrups",
+      "category": "Raw Material Expenses",
+      "amount": 540,
+      "date": "2026-11-26",
+      "paymentMode": "UPI",
+      "notes": "Barista syrup and condiment restock"
+    },
+    {
+      "id": "exp-5",
+      "title": "BESCOM Commercial Espresso & HVAC Electricity",
+      "category": "Electricity Bills",
+      "amount": 950,
+      "date": "2026-11-21",
+      "paymentMode": "Bank Transfer",
+      "notes": "Pro-rata fortnightly utility bill"
+    }
+  ],
+  "settings": {
+    "shopName": "Aroma & Roast Reserve",
+    "tagline": "Handcrafted Coffee Roastery & Fine Tea Lounge",
+    "logoText": "AR",
+    "address": "42 Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038",
+    "phone": "+91 80 4123 8890",
+    "email": "concierge@aromaroast.in",
+    "gstNumber": "29AABCA8492K1Z5",
+    "gstPercent": 5,
+    "cgstPercent": 2.5,
+    "sgstPercent": 2.5,
+    "currencySymbol": "₹",
+    "currencyCode": "INR",
+    "defaultMinStockLevel": 15,
+    "enableAutoLowStockAlerts": true,
+    "receiptFooterMessage": "Thank you for savouring handcrafted blends at Aroma & Roast Reserve. Visit us again soon!"
+  },
+  "users": [
+    {
+      "id": "u-1",
+      "name": "Vikramaditya Rao",
+      "email": "admin@aromaroast.in",
+      "role": "Admin",
+      "title": "General Manager & Head Roaster",
+      "active": true,
+      "permissions": [
+        "Full System Access",
+        "POS Billing & Refunds",
+        "Inventory & Pricing Control",
+        "Financial & Tax Reports",
+        "Supplier & Expense Ledger",
+        "User & Role Administration"
+      ]
+    },
+    {
+      "id": "u-2",
+      "name": "Ananya Sharma",
+      "email": "staff@aromaroast.in",
+      "role": "Staff",
+      "title": "Senior Barista & Shift Lead",
+      "active": true,
+      "permissions": [
+        "POS Billing & Receipts",
+        "Inventory Stock Updates",
+        "Order Lookup & History",
+        "Low-Stock Restock Alerts"
+      ]
+    },
+    {
+      "id": "u-3",
+      "name": "Rohan Deshmukh",
+      "email": "rohan@aromaroast.in",
+      "role": "Staff",
+      "title": "Tea Sommelier & Cashier",
+      "active": true,
+      "permissions": [
+        "POS Billing & Receipts",
+        "Inventory Stock Updates",
+        "Order Lookup & History"
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1796140750297-968n",
+      "type": "low_stock",
+      "title": "Low Stock Alert: Assam Golden Tip Cardamom Tea",
+      "message": "Product AR-107 is at 11 units (Minimum required: 18).",
+      "createdAt": "2026-12-01T15:59:10.297Z",
+      "read": false,
+      "productId": "prod-7"
+    },
+    {
+      "id": "notif-1796140658241",
+      "type": "restock",
+      "title": "Stock Updated: Belgian Mocha Cream Frappe",
+      "message": "Belgian Mocha Cream Frappe (AR-105) stock is now 30 units.",
+      "createdAt": "2026-12-01T15:57:38.242Z",
+      "read": false,
+      "productId": "prod-5"
+    },
+    {
+      "id": "notif-1796140655967",
+      "type": "restock",
+      "title": "Stock Updated: Single-Origin Malabar Cortado",
+      "message": "Single-Origin Malabar Cortado (AR-103) stock is now 30 units.",
+      "createdAt": "2026-12-01T15:57:35.967Z",
+      "read": false,
+      "productId": "prod-3"
+    },
+    {
+      "id": "notif-1796140653001",
+      "type": "restock",
+      "title": "Stock Updated: Himalayan Jasmine Pearl Green Tea",
+      "message": "Himalayan Jasmine Pearl Green Tea (AR-109) stock is now 27 units.",
+      "createdAt": "2026-12-01T15:57:33.001Z",
+      "read": false,
+      "productId": "prod-9"
+    },
+    {
+      "id": "notif-1",
+      "type": "out_of_stock",
+      "title": "Out of Stock Alert: Himalayan Jasmine Pearl Green Tea",
+      "message": "Product AR-109 has 0 units remaining (Minimum threshold: 12 units). Immediate restock of 24 units recommended.",
+      "createdAt": "2026-12-01T10:15:00.000Z",
+      "read": false,
+      "productId": "prod-9"
+    },
+    {
+      "id": "notif-2",
+      "type": "low_stock",
+      "title": "Low Stock Alert: Belgian 70% Dark Ganache Tart",
+      "message": "Product AR-112 is down to 5 units (Minimum threshold: 12 units). Contact Le Fourneau Boulangerie.",
+      "createdAt": "2026-12-01T11:15:00.000Z",
+      "read": false,
+      "productId": "prod-12"
+    },
+    {
+      "id": "notif-3",
+      "type": "low_stock",
+      "title": "Low Stock Alert: Belgian Mocha Cream Frappe",
+      "message": "Product AR-105 has 6 units remaining (Minimum threshold: 15 units). Restock required.",
+      "createdAt": "2026-12-01T12:15:00.000Z",
+      "read": false,
+      "productId": "prod-5"
+    },
+    {
+      "id": "notif-4",
+      "type": "low_stock",
+      "title": "Low Stock Alert: Single-Origin Malabar Cortado",
+      "message": "Product AR-103 has 8 units remaining (Minimum threshold: 15 units).",
+      "createdAt": "2026-12-01T13:15:00.000Z",
+      "read": true,
+      "productId": "prod-3"
+    }
+  ]
+}
